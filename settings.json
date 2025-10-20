@@ -1,0 +1,120 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions": [],
+    "alwaysOnTop": false,
+    "compatibility.enableUnfocusedAcrylic": true,
+    "copyFormatting": "none",
+    "copyOnSelect": false,
+    "defaultProfile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+    "keybindings": 
+    [
+        {
+            "id": "Terminal.CopyToClipboard",
+            "keys": "ctrl+c"
+        },
+        {
+            "id": "Terminal.FindText",
+            "keys": "ctrl+shift+f"
+        },
+        {
+            "id": "Terminal.PasteFromClipboard",
+            "keys": "ctrl+v"
+        },
+        {
+            "id": "Terminal.DuplicatePaneAuto",
+            "keys": "alt+shift+d"
+        }
+    ],
+    "minimizeToNotificationArea": false,
+    "newTabMenu": 
+    [
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles": 
+    {
+        "defaults": {},
+        "list": 
+        [
+            {
+                "backgroundImage": "C:/Users/Acer/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/cp2077L.gif",
+                "colorScheme": "Cyberpunk",
+                "cursorColor": "#FF3C3C",
+                "cursorShape": "vintage",
+                "experimental.retroTerminalEffect": true,
+                "font": 
+                {
+                    "face": "PxPlus IBM VGA8"
+                },
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell",
+                "padding": "15, 15, 15, 15"
+            },
+            {
+                "backgroundImage": "C:/Users/Acer/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/cp2077L.gif",
+                "colorScheme": "Cyberpunk",
+                "cursorColor": "#FF3C3C",
+                "cursorShape": "vintage",
+                "experimental.retroTerminalEffect": true,
+                "font": 
+                {
+                    "face": "PxPlus IBM VGA8"
+                },
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt",
+                "padding": "15, 15, 15, 15"
+            },
+            {
+                "backgroundImage": "C:/Users/Acer/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/cp2077L.gif",
+                "colorScheme": "Cyberpunk",
+                "cursorColor": "#FF3C3C",
+                "cursorShape": "vintage",
+                "experimental.retroTerminalEffect": true,
+                "font": 
+                {
+                    "face": "PxPlus IBM VGA8"
+                },
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": false,
+                "name": "Azure Cloud Shell",
+                "padding": "15, 15, 15, 15",
+                "source": "Windows.Terminal.Azure"
+            }
+        ]
+    },
+    "schemes": 
+    [
+        {
+            "background": "#090300",
+            "black": "#090300",
+            "blue": "#26BDFD",
+            "brightBlack": "#5C5855",
+            "brightBlue": "#807D7C",
+            "brightCyan": "#CDAB53",
+            "brightGreen": "#3A3432",
+            "brightPurple": "#D6D5D4",
+            "brightRed": "#E8BBD0",
+            "brightWhite": "#F7F7F7",
+            "brightYellow": "#FF9494",
+            "cursorColor": "#FFFFFF",
+            "cyan": "#B5E4F4",
+            "foreground": "#FF3C3C",
+            "green": "#01A252",
+            "name": "Cyberpunk",
+            "purple": "#A16A94",
+            "red": "#FF1100",
+            "selectionBackground": "#FFFFFF",
+            "white": "#A5A2A2",
+            "yellow": "#FDED02"
+        }
+    ],
+    "showAdminShield": true,
+    "showTabsFullscreen": false,
+    "showTerminalTitleInTitlebar": true,
+    "themes": [],
+    "useAcrylicInTabRow": true
+}
